@@ -1327,3 +1327,13 @@ h3, h4, .btn, .btn-outline, .chip, .skill-info, .project-tags span { font-weight
 body:has(.navbar.nav-hidden) :is(#lang-btn, #theme-btn):not(:focus-visible) { opacity: 0; transform: translateX(80px); pointer-events: none; }
 [dir="rtl"] body:has(.navbar.nav-hidden) :is(#lang-btn, #theme-btn):not(:focus-visible) { transform: translateX(-80px); }
 @media (prefers-reduced-motion: reduce) { #lang-btn, #theme-btn { transition: none; } }
+
+/* شريط السكرول بألوان الثيم */
+html { color-scheme: dark; scrollbar-color: var(--primary-color) var(--bg-color); }
+html[data-theme="light"] { color-scheme: light; }
+/* سفاري القديم لا يدعم scrollbar-color */
+@supports not (scrollbar-color: red black) {
+    ::-webkit-scrollbar { width: 12px; }
+    ::-webkit-scrollbar-track { background: var(--bg-color); }
+    ::-webkit-scrollbar-thumb { background: var(--primary-color); border: 3px solid var(--bg-color); border-radius: 12px; }
+}
