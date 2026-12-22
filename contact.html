@@ -1,118 +1,94 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HaRith | Contact</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- أيقونة الموقع (Favicon) -->
+    <meta name="description" content="Contact Harith on Telegram, Instagram, Discord, GitHub or email.">
+    <link rel="canonical" href="https://harith.blog/contact.html">
+    <meta property="og:title" content="HaRith | Contact">
+    <meta property="og:description" content="Contact Harith on Telegram, Instagram, Discord, GitHub or email.">
+    <meta property="og:image" content="https://harith.blog/images/hero.webp">
+    <meta property="og:url" content="https://harith.blog/contact.html">
+    <meta property="og:type" content="website">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <!-- اللغة والثيم المحفوظين قبل الرسم حتى لا ترمش الصفحة -->
+    <script>
+        (function () {
+            var d = document.documentElement, l, t;
+            try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+            if (!l) l = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+            d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            d.dataset.theme = t || 'dark';
+            d.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5.1.1">
 </head>
 <body>
-
-    <nav class="navbar">
+    <!-- الترجمة: النص الإنجليزي داخل العنصر، والعربي بخاصية data-ar بنفس العنصر -->
+    <nav class="navbar" aria-label="Main">
         <div class="container">
             <a href="index.html" class="logo glitch" data-text="HaRith">HaRith</a>
-            <ul class="nav-menu">
-                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                <li><a href="services.html" data-i18n="nav_services">Services</a></li>
-                <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+            <!-- الأيقونة التي لا تسعها الشاشة تنتقل وحدها إلى القائمة الجانبية -->
+            <ul class="nav-icons" id="nav-icons">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="tip" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="tip" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="tip" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="tip" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="tip" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="tip" data-ar="تواصل">Contact</span></a></li>
             </ul>
+            <button class="round-btn more-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="More pages" data-ar-aria-label="المزيد" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
         </div>
     </nav>
+    <div class="sidebar-shade" id="sidebar-shade" hidden></div>
+    <aside class="sidebar" id="sidebar" inert>
+        <button class="round-btn" id="sidebar-close" type="button" aria-label="Close" data-ar-aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <ul id="sidebar-links">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="side-label" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="side-label" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="side-label" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="side-label" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="side-label" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="side-label" data-ar="تواصل">Contact</span></a></li>
+        </ul>
+    </aside>
 
-    <section class="contact-section hidden">
+    <main>
+    <section class="contact-section">
         <div class="container">
+            <h1 class="section-title" data-ar="تواصل معي">Contact</h1>
             <div class="contact-free-layout">
-                <div class="contact-avatar">
-                    <!-- ضع صورتك الرسمية هنا -->
-                    <img src="images/photo_23.webp" alt="Harith's Photo" data-i18n="alt_hero_img">
-                </div>
-                <h2 data-i18n="contact_name">Harith</h2>
-                <p class="bio" data-i18n="contact_bio">
-                    Web Developer and UI Designer, currently working on private projects and studying at the University of Technology.
-                    Available for Full Stack projects or UI design. You can contact me directly via the platforms below to discuss your project details.
-                </p>
-                
+                <div class="contact-avatar"><img src="images/photo_23.webp" width="640" height="640" alt="Harith's Photo" data-ar-alt="صورة حارث"></div>
+                <p class="bio" data-ar="متاح لاستلام مشاريع برمجية كاملة أو تصميم واجهات. راسلني عبر أي منصة أدناه.">Available for Full Stack projects or UI design. Message me on any platform below.</p>
                 <div class="social-links">
-                    <!-- رابط الانستقرام -->
-                    <a href="https://instagram.com/5tp.9" target="_blank" class="social-btn insta">
-                        <!-- SVG أيقونة انستقرام -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                        </svg>
-                        <span>Instagram</span>
-                    </a>
-
-                    <!-- رابط التيليجرام -->
-                    <a href="https://t.me/FFFFFx" target="_blank" class="social-btn telegram">
-                        <!-- SVG أيقونة تيليجرام -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="22" y1="2" x2="11" y2="13"></line>
-                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                        </svg>
-                        <span>Telegram</span>
-                    </a>
-
-                    <!-- Discord -->
-                    <a href="https://discord.com/users/459948332861751296" target="_blank" class="social-btn discord">
-                        <!-- SVG أيقونة Gamepad (رمز للديكسورد) -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="6" width="20" height="12" rx="2"></rect>
-                            <path d="M6 12h4m-2-2v4m10-2h2"></path>
-                        </svg>
-                        <span>Discord</span>
-                    </a>
-
-                    <!-- Email -->
-                    <a href="mailto:harith12342461@gmail.com" class="social-btn email">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        <span>Email</span>
-                    </a>
+                    <a href="https://instagram.com/5tp.9" target="_blank" rel="noopener" class="social-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span data-ar="انستغرام">Instagram</span></a>
+                    <a href="https://t.me/itharith" target="_blank" rel="noopener" class="social-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span data-ar="تيليجرام">Telegram</span></a>
+                    <a href="https://discord.com/users/459948332861751296" target="_blank" rel="noopener" class="social-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4m-2-2v4m10-2h2"/></svg><span data-ar="ديسكورد">Discord</span></a>
+                    <a href="https://github.com/itsharith" target="_blank" rel="noopener" class="social-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.6 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></svg><span data-ar="GitHub">GitHub</span></a>
+                    <a href="mailto:harith12342461@gmail.com" class="social-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span data-ar="الإيميل">Email</span></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="main-footer">
+    <section class="cta">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col about-col">
-                    <h3 class="logo">HaRith</h3>
-                    <p data-i18n="footer_about">Web Designer & Developer aiming to provide the best digital solutions.</p>
-                </div>
-                
-                <div class="footer-col links-col">
-                    <h4 data-i18n="footer_links">Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
-                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col map-col">
-                    <h4 data-i18n="footer_uni">University of Technology</h4>
-                    <div class="mini-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer_copy">All rights reserved &copy; 2023 HaRith</p>
-            </div>
+            <h2 data-ar="لديك فكرة مشروع؟">Have a project in mind?</h2>
+            <p data-ar="اختر ما تحتاجه وستُكتب الرسالة تلقائياً.">Pick what you need and the message writes itself.</p>
+            <a class="btn" href="request.html" data-ar="أرسل طلبك">Send a request</a>
         </div>
-    </footer>
+    </section>
+
+    </main>
 
     <!-- القائمة العائمة (أزرار التحكم + الصعود للأعلى) -->
     <div class="floating-controls">
-        <button id="scrollToTopBtn" title="Go to top">▲</button>
+        <button id="scrollToTopBtn" type="button" aria-label="Back to top" data-ar-aria-label="العودة للأعلى" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
         
         <button id="lang-btn" class="lang-btn">AR</button>
         
@@ -125,6 +101,34 @@
             </span>
         </button>
     </div>
-    <script src="script.js?v=1.0.1"></script>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3 class="logo">HaRith</h3>
+                    <p data-ar="مصمم ومطور ويب أهدف لتقديم أفضل الحلول الرقمية. شكراً لزيارتك موقعي الشخصي.">Web Designer &amp; Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
+                </div>
+                <div class="footer-col links-col">
+                    <h4 data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="projects.html" data-ar="مشاريعي">Projects</a></li>
+                        <li><a href="services.html" data-ar="خدماتي">Services</a></li>
+                        <li><a href="about.html" data-ar="عني">About</a></li>
+                        <li><a href="request.html" data-ar="أرسل طلبك">Send a request</a></li>
+                        <li><a href="contact.html" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col map-col">
+                    <h4 data-ar="الجامعة التكنولوجية">University of Technology</h4>
+                    <div class="mini-map"><iframe title="University of Technology map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p><span data-ar="جميع الحقوق محفوظة">All rights reserved</span> &copy; <span id="year">2026</span> HaRith</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=5.1.1"></script>
 </body>
 </html>

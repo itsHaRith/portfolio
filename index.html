@@ -1,163 +1,167 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HaRith | Portfolio</title>
-    
-    <!-- SEO & Meta Tags -->
-    <meta name="description" content="HaRith - Full Stack Web Developer & UI/UX Designer. Professional web development services, custom websites, and modern designs.">
-    <meta name="keywords" content="Web Developer, UI/UX, Portfolio, HTML, CSS, JavaScript, React, MongoDB, Iraq, Developer">
-    <meta name="author" content="HaRith">
-    
-    <!-- Open Graph (للمشاركة على فيسبوك، ديسكورد، تويتر) -->
-    <meta property="og:title" content="HaRith | Web Developer Portfolio">
-    <meta property="og:description" content="Professional Web Developer & UI Designer. Check out my projects and services.">
-    <meta property="og:image" content="https://harith.blog/images/photo_2025-10-18_04-40-05.webp">
+    <title>HaRith | Full Stack Web Developer</title>
+    <meta name="description" content="Harith is a full stack web developer and UI/UX designer in Baghdad. Online stores, business websites and management systems.">
+    <link rel="canonical" href="https://harith.blog/">
+    <meta property="og:title" content="HaRith | Full Stack Web Developer">
+    <meta property="og:description" content="Harith is a full stack web developer and UI/UX designer in Baghdad. Online stores, business websites and management systems.">
+    <meta property="og:image" content="https://harith.blog/images/hero.webp">
     <meta property="og:url" content="https://harith.blog/">
     <meta property="og:type" content="website">
-
-    <link rel="stylesheet" href="style.css">
-    <!-- أيقونة الموقع (Favicon) -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <!-- خطوط عربية وانجليزية من جوجل -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
-
-    <!-- Structured Data (Schema.org) for SEO -->
+    <!-- اللغة والثيم المحفوظين قبل الرسم حتى لا ترمش الصفحة -->
+    <script>
+        (function () {
+            var d = document.documentElement, l, t;
+            try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+            if (!l) l = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+            d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            d.dataset.theme = t || 'dark';
+            d.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5.1.1">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "HaRith",
+      "name": "Harith",
       "url": "https://harith.blog",
-      "image": "https://harith.blog/images/photo_2025-10-18_04-40-05.webp",
+      "image": "https://harith.blog/images/hero.webp",
       "jobTitle": "Full Stack Web Developer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Freelancer"
-      },
-      "sameAs": [
-        "https://instagram.com/5tp.9",
-        "https://github.com/itsharith",
-        "https://discord.com/users/459948332861751296"
-      ],
-      "description": "Professional Full Stack Web Developer and UI/UX Designer based in Iraq, specializing in modern web solutions."
+      "sameAs": ["https://instagram.com/5tp.9", "https://github.com/itsharith", "https://t.me/itharith"]
     }
     </script>
 </head>
 <body>
-
-    <!-- شريط التنقل -->
-    <nav class="navbar">
+    <!-- الترجمة: النص الإنجليزي داخل العنصر، والعربي بخاصية data-ar بنفس العنصر -->
+    <nav class="navbar" aria-label="Main">
         <div class="container">
             <a href="index.html" class="logo glitch" data-text="HaRith">HaRith</a>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
-                <li><a href="services.html" data-i18n="nav_services">Services</a></li>
-                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            <!-- الأيقونة التي لا تسعها الشاشة تنتقل وحدها إلى القائمة الجانبية -->
+            <ul class="nav-icons" id="nav-icons">
+                <li><a href="index.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="tip" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="tip" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="tip" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="tip" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="tip" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="tip" data-ar="تواصل">Contact</span></a></li>
             </ul>
+            <button class="round-btn more-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="More pages" data-ar-aria-label="المزيد" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
         </div>
     </nav>
+    <div class="sidebar-shade" id="sidebar-shade" hidden></div>
+    <aside class="sidebar" id="sidebar" inert>
+        <button class="round-btn" id="sidebar-close" type="button" aria-label="Close" data-ar-aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <ul id="sidebar-links">
+                <li><a href="index.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="side-label" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="side-label" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="side-label" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="side-label" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="side-label" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="side-label" data-ar="تواصل">Contact</span></a></li>
+        </ul>
+    </aside>
 
-    <!-- قسم الهيرو (المقدمة) -->
-    <header class="hero">
+    <main>
+    <header class="hero" id="home">
+        <div class="hero-photo"><img src="images/hero.webp" srcset="images/hero.webp 1600w, images/hero-large.webp 2560w" sizes="130vw" width="1600" height="900" fetchpriority="high" alt="Harith's Photo" data-ar-alt="صورة حارث"></div>
         <div class="container">
-            <div class="hero-wrapper">
-                <div class="hero-text hidden">
-                    <h1 data-i18n="hero_title">Hi, I'm <span class="highlight">Harith</span></h1>
-                    <h3 class="job-title">Full Stack Web Developer & UI/UX Designer</h3>
-                    <p class="description" data-i18n="hero_desc">
-                        I work as a Freelance Web Developer specializing in building modern websites and applications.
-                        I combine my practical market experience with my academic studies in Computer Science at the University of Technology, giving me a deep understanding of programming fundamentals and the latest technologies.
-                        I master database management (MongoDB), Front-end development, and User Experience (UX) to provide you with a complete and professional digital product.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="contact.html" class="btn" data-i18n="btn_contact">Contact Me</a>
-                        <a href="#projects" class="btn-outline" data-i18n="btn_projects">View Projects</a>
-                    </div>
+            <div class="hero-text">
+                <h1 data-ar="أهلاً، أنا &lt;span class=&quot;highlight&quot;&gt;حارث&lt;/span&gt;">Hi, I'm <span class="highlight">Harith</span></h1>
+                <p class="job-title"><span class="role-full" data-ar="مطور Full Stack ومصمم واجهات">Full Stack Web Developer &amp; UI/UX Designer</span><span class="role-typed" id="typed" aria-hidden="true"></span></p>
+                <p class="description" data-ar="أبني متاجر إلكترونية ومواقع أعمال وأنظمة إدارة، بالعربية والإنجليزية.">I build online stores, business websites and management systems, in Arabic and English.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="request.html" data-ar="أرسل طلبك">Send a request</a>
+                    <a class="btn-outline" href="projects.html" data-ar="شاهد أعمالي">View Projects</a>
                 </div>
-                <div class="hero-image hidden">
-                    <div class="img-box">
-                        <!-- ضع صورتك هنا -->
-                        <img src="images/photo_2025-10-18_04-40-05.webp" alt="Harith's Photo" data-i18n="alt_hero_img">
-                    </div>
-                </div>
+                <div class="hero-icons"><a href="https://instagram.com/5tp.9" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a><a href="https://t.me/itharith" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></a><a href="https://github.com/itsharith" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.6 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a></div>
             </div>
         </div>
     </header>
 
-    <!-- قسم المهارات -->
-    <section class="skills-section hidden">
+    <!-- شريط التقنيات المتحرك (النسخة الثانية للتكرار فقط) -->
+    <div class="marquee" dir="ltr">
+        <div class="marquee-track">
+            <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>Next.js</li><li>MongoDB</li><li>Python</li><li>Django</li><li>Figma</li><li>Three.js</li><li>Blender</li></ul>
+            <ul aria-hidden="true"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>Next.js</li><li>MongoDB</li><li>Python</li><li>Django</li><li>Figma</li><li>Three.js</li><li>Blender</li></ul>
+        </div>
+    </div>
+
+    <section class="skills-section">
         <div class="container">
-            <h2 class="section-title" data-i18n="skills_title">Skills</h2>
+            <h2 class="section-title" data-ar="المهارات">Skills</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <h3 data-i18n="skills_frontend">Front-End</h3>
+                    <h3 data-ar="تطوير الواجهات">Front-End</h3>
                     <div class="skill-list">
                         <div class="skill-item" data-target="100">
-                            <div class="skill-info"><span class="skill-name">HTML</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">HTML</span><span class="skill-percent">100%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="100">
-                            <div class="skill-info"><span class="skill-name">CSS</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">CSS</span><span class="skill-percent">100%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="80">
-                            <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-percent">80%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="80">
-                            <div class="skill-info"><span class="skill-name">React & Tailwind CSS</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">React &amp; Tailwind CSS</span><span class="skill-percent">80%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                     </div>
                 </div>
-
                 <div class="skill-card">
-                    <h3 data-i18n="skills_backend">Back-End & DBs</h3>
+                    <h3 data-ar="الخوادم وقواعد البيانات">Back-End &amp; DBs</h3>
                     <div class="skill-list">
                         <div class="skill-item" data-target="50">
-                            <div class="skill-info"><span class="skill-name">Next.js 16</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">Next.js 16</span><span class="skill-percent">50%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="70">
-                            <div class="skill-info"><span class="skill-name">Python</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">Python</span><span class="skill-percent">70%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="70">
-                            <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percent">70%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="30">
-                            <div class="skill-info"><span class="skill-name">Django</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">Django</span><span class="skill-percent">30%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                     </div>
                 </div>
-
                 <div class="skill-card">
-                    <h3 data-i18n="skills_design">Design & 3D</h3>
+                    <h3 data-ar="التصميم وثلاثي الأبعاد">Design &amp; 3D</h3>
                     <div class="skill-list">
                         <div class="skill-item" data-target="70">
-                            <div class="skill-info"><span class="skill-name">Figma</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">Figma</span><span class="skill-percent">70%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="20">
-                            <div class="skill-info"><span class="skill-name">Blender & Three.js (3D)</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name">Blender &amp; Three.js (3D)</span><span class="skill-percent">20%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                     </div>
                 </div>
-
                 <div class="skill-card">
-                    <h3 data-i18n="skills_languages">Languages</h3>
+                    <h3 data-ar="اللغات">Languages</h3>
                     <div class="skill-list">
                         <div class="skill-item" data-target="100">
-                            <div class="skill-info"><span class="skill-name" data-i18n="skill_ar">Arabic (Native)</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name" data-ar="العربية (اللغة الأم)">Arabic (Native)</span><span class="skill-percent">100%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                         <div class="skill-item" data-target="75">
-                            <div class="skill-info"><span class="skill-name" data-i18n="skill_en">English (B2)</span><span class="skill-percent">0%</span></div>
+                            <div class="skill-info"><span class="skill-name" data-ar="الإنجليزية (مستوى B2)">English (B2)</span><span class="skill-percent">75%</span></div>
                             <div class="progress-bar"><div class="fill"></div></div>
                         </div>
                     </div>
@@ -166,141 +170,64 @@
         </div>
     </section>
 
-    <!-- قسم المشاريع -->
-    <section class="projects-section hidden" id="projects">
+    <section class="projects-section">
         <div class="container">
-            <h2 class="section-title" data-i18n="projects_title">My Projects</h2>
-            <div class="grid-container">
-                <!-- مشروع 1 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <!-- ضع صورة مشروعك هنا -->
-                        <img src="images/project2.webp" alt="Educational Courses Platform" data-i18n="proj_1_title" loading="lazy">
-                    </div>
+            <h2 class="section-title" data-ar="أبرز المشاريع">Featured Projects</h2>
+            <div class="grid-container projects">
+                <article class="card project-card" data-kind="store system">
+                    <div class="card-img-holder"><img src="images/cozmtik.webp" alt="Sky Beauty E-commerce" data-ar-alt="متجر سكاي بيوتي لمستحضرات التجميل" loading="lazy"></div>
                     <div class="card-content">
-                        <h3 data-i18n="proj_1_title">Educational Courses Platform</h3>
-                        <p data-i18n="proj_1_desc">A modern platform for online courses featuring an intuitive UI and responsive design.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
+                        <h3 data-ar="متجر سكاي بيوتي لمستحضرات التجميل">Sky Beauty E-commerce</h3>
+                        <p data-ar="متجر إلكتروني متكامل لمستحضرات التجميل مع لوحة تحكم، إدارة المخزون، ونظام التوصيل.">A complete cosmetics store with an admin dashboard, full inventory control, and delivery management.</p>
+                        <div class="project-tags"><span>Next.js</span><span>MongoDB</span><span>Full-Stack</span><span>Admin</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://sky-beauty-suite-main.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=store" data-ar="اطلب مثله">Order similar</a>
                         </div>
-                        <a href="https://itsharith.github.io/courses_website/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
                     </div>
-                </div>
-                <!-- مشروع 2 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <img src="images/Screenshot 2026-01-09 205644.webp" alt="TEDx Website" data-i18n="proj_2_title" loading="lazy">
-                    </div>
+                </article>
+                <article class="card project-card" data-kind="system">
+                    <div class="card-img-holder"><img src="images/pic-sys.webp" alt="Attendance Management System" data-ar-alt="نظام تسجيل الحضور المتكامل" loading="lazy"></div>
                     <div class="card-content">
-                        <h3 data-i18n="proj_2_title">TEDx Website</h3>
-                        <p data-i18n="proj_2_desc">Design and development of a TEDx event website, including speakers and schedule.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>UI/UX</span>
+                        <h3 data-ar="نظام تسجيل الحضور المتكامل">Attendance Management System</h3>
+                        <p data-ar="تسجيل حضور بمسح QR، مع خريطة مقاعد ولوحة تحكم شاملة لإدارة البيانات.">Check-in with QR scanning, a live seating map and a full attendance dashboard.</p>
+                        <div class="project-tags"><span>React</span><span>Tailwind CSS</span><span>QR</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://sys-check-in.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=system" data-ar="اطلب مثله">Order similar</a>
                         </div>
-                        <a href="https://itsharith.github.io/Tedx-Ui/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
                     </div>
-                </div>
-                <!-- مشروع 3 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <!-- ضع صورة مشروع نظام الحضور هنا -->
-                        <img src="images/pic-sys.webp" alt="Attendance Management System" data-i18n="proj_3_title" loading="lazy">
-                    </div>
+                </article>
+                <article class="card project-card" data-kind="site">
+                    <div class="card-img-holder"><img src="images/Screenshot%202026-01-09%20205644.webp" alt="TEDx Website" data-ar-alt="موقع تيدكس (TEDx)" loading="lazy"></div>
                     <div class="card-content">
-                        <h3 data-i18n="proj_3_title">Attendance Management System</h3>
-                        <p data-i18n="proj_3_desc">A fully integrated check-in and attendance tracking system with a comprehensive dashboard.</p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Tailwind CSS</span>
-                            <span>Vercel</span>
+                        <h3 data-ar="موقع تيدكس (TEDx)">TEDx Website</h3>
+                        <p data-ar="تصميم وتطوير موقع لحدث تيدكس، يشمل المتحدثين والجدول الزمني.">Design and development of a TEDx event website, including speakers and schedule.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://itsharith.github.io/Tedx-Ui/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=business" data-ar="اطلب مثله">Order similar</a>
                         </div>
-                        <a href="https://sys-check-in.vercel.app/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
                     </div>
-                </div>
-                <!-- مشروع 4 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <!-- ضع صورة مشروع متجر الكوزمتك هنا -->
-                        <img src="images/cozmtik.webp" alt="Sky Beauty E-commerce" data-i18n="proj_4_title" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 data-i18n="proj_4_title">Sky Beauty E-commerce</h3>
-                        <p data-i18n="proj_4_desc">A complete cosmetics store with an admin dashboard, full inventory control, and delivery management.</p>
-                        <div class="project-tags">
-                            <span>Next.js</span>
-                            <span>MongoDB</span>
-                            <span>Full-Stack</span>
-                            <span>Admin</span>
-                        </div>
-                        <a href="https://sky-beauty-suite-main.vercel.app/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
-                    </div>
-                </div>
-                <!-- مشروع 5 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <!-- ضع صورة قالب البورتفوليو هنا -->
-                        <img src="images/portfolio.webp" alt="Nexus Portfolio Template" data-i18n="proj_5_title" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 data-i18n="proj_5_title">Nexus Portfolio Template</h3>
-                        <p data-i18n="proj_5_desc">A modern and customizable portfolio template designed for developers and creatives.</p>
-                        <div class="project-tags">
-                            <span>Responsive</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <a href="https://nexus-core-project.vercel.app/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
-                    </div>
-                </div>
-                <!-- مشروع 6 -->
-                <div class="card project-card">
-                    <div class="card-img-holder">
-                        <!-- ضع صورة مشروع المطعم هنا -->
-                        <img src="images/menu-project.webp" alt="Restaurant Menu & Landing Page" data-i18n="proj_6_title" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 data-i18n="proj_6_title">Restaurant Menu & Landing Page</h3>
-                        <p data-i18n="proj_6_desc">An interactive digital menu seamlessly connected with a professional restaurant landing page.</p>
-                        <div class="project-tags">
-                            <span>HTML/CSS</span>
-                            <span>JavaScript</span>
-                            <span>Interactive</span>
-                        </div>
-                        <a href="https://meneu.vercel.app/" class="btn-outline" target="_blank" data-i18n="btn_visit">Visit Site</a>
-                    </div>
-                </div>
+                </article>
             </div>
+            <p class="more-link"><a class="btn-outline" href="projects.html" data-ar="كل المشاريع">All projects</a></p>
         </div>
     </section>
 
-    <!-- قسم الصور الخاصة (المعرض) -->
-    <section class="gallery-section hidden">
+    <section class="cta">
         <div class="container">
-            <h2 class="section-title" data-i18n="gallery_title">Gallery</h2>
-            <p style="text-align: center; margin-bottom: 20px;" data-i18n="gallery_desc">A glimpse of my university and professional life</p>
-            <div class="grid-container">
-                <div class="photo-frame">
-                    <!-- ضع صورتك هنا -->
-                    <img src="images/photo1.webp" alt="Personal Photo" data-i18n="alt_gallery_img" loading="lazy">
-                </div>
-                <div class="photo-frame">
-                    <img src="images/photo2.webp" alt="Personal Photo" data-i18n="alt_gallery_img" loading="lazy">
-                </div>
-                <div class="photo-frame">
-                    <img src="images/photo3.webp" alt="Personal Photo" data-i18n="alt_gallery_img" loading="lazy">
-                </div>
-            </div>
+            <h2 data-ar="لديك فكرة مشروع؟">Have a project in mind?</h2>
+            <p data-ar="اختر ما تحتاجه وستُكتب الرسالة تلقائياً.">Pick what you need and the message writes itself.</p>
+            <a class="btn" href="request.html" data-ar="أرسل طلبك">Send a request</a>
         </div>
     </section>
+
+    </main>
 
     <!-- القائمة العائمة (أزرار التحكم + الصعود للأعلى) -->
     <div class="floating-controls">
-        <button id="scrollToTopBtn" title="Go to top">▲</button>
+        <button id="scrollToTopBtn" type="button" aria-label="Back to top" data-ar-aria-label="العودة للأعلى" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
         
         <button id="lang-btn" class="lang-btn">AR</button>
         
@@ -319,31 +246,28 @@
             <div class="footer-grid">
                 <div class="footer-col about-col">
                     <h3 class="logo">HaRith</h3>
-                    <p data-i18n="footer_about">Web Designer & Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
+                    <p data-ar="مصمم ومطور ويب أهدف لتقديم أفضل الحلول الرقمية. شكراً لزيارتك موقعي الشخصي.">Web Designer &amp; Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
                 </div>
-                
                 <div class="footer-col links-col">
-                    <h4 data-i18n="footer_links">Quick Links</h4>
+                    <h4 data-ar="روابط سريعة">Quick Links</h4>
                     <ul>
-                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
-                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                        <li><a href="index.html" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="projects.html" data-ar="مشاريعي">Projects</a></li>
+                        <li><a href="services.html" data-ar="خدماتي">Services</a></li>
+                        <li><a href="about.html" data-ar="عني">About</a></li>
+                        <li><a href="request.html" data-ar="أرسل طلبك">Send a request</a></li>
+                        <li><a href="contact.html" data-ar="تواصل">Contact</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-col map-col">
-                    <h4 data-i18n="footer_uni">University of Technology</h4>
-                    <div class="mini-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                    </div>
+                    <h4 data-ar="الجامعة التكنولوجية">University of Technology</h4>
+                    <div class="mini-map"><iframe title="University of Technology map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer_copy">All rights reserved &copy; 2023 HaRith</p>
-            </div>
+            <div class="footer-bottom"><p><span data-ar="جميع الحقوق محفوظة">All rights reserved</span> &copy; <span id="year">2026</span> HaRith</p></div>
         </div>
     </footer>
 
-    <script src="script.js?v=1.0.1"></script>
+    <script src="script.js?v=5.1.1"></script>
 </body>
 </html>

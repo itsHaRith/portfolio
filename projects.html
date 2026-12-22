@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HaRith | Projects</title>
+    <meta name="description" content="Projects by Harith: online stores, attendance systems, event sites and restaurant menus.">
+    <link rel="canonical" href="https://harith.blog/projects.html">
+    <meta property="og:title" content="HaRith | Projects">
+    <meta property="og:description" content="Projects by Harith: online stores, attendance systems, event sites and restaurant menus.">
+    <meta property="og:image" content="https://harith.blog/images/hero.webp">
+    <meta property="og:url" content="https://harith.blog/projects.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- اللغة والثيم المحفوظين قبل الرسم حتى لا ترمش الصفحة -->
+    <script>
+        (function () {
+            var d = document.documentElement, l, t;
+            try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+            if (!l) l = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+            d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            d.dataset.theme = t || 'dark';
+            d.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5.1.1">
+</head>
+<body>
+    <!-- الترجمة: النص الإنجليزي داخل العنصر، والعربي بخاصية data-ar بنفس العنصر -->
+    <nav class="navbar" aria-label="Main">
+        <div class="container">
+            <a href="index.html" class="logo glitch" data-text="HaRith">HaRith</a>
+            <!-- الأيقونة التي لا تسعها الشاشة تنتقل وحدها إلى القائمة الجانبية -->
+            <ul class="nav-icons" id="nav-icons">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="tip" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="tip" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="tip" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="tip" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="tip" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="tip" data-ar="تواصل">Contact</span></a></li>
+            </ul>
+            <button class="round-btn more-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="More pages" data-ar-aria-label="المزيد" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+    </nav>
+    <div class="sidebar-shade" id="sidebar-shade" hidden></div>
+    <aside class="sidebar" id="sidebar" inert>
+        <button class="round-btn" id="sidebar-close" type="button" aria-label="Close" data-ar-aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <ul id="sidebar-links">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="side-label" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="side-label" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="side-label" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="side-label" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="side-label" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="side-label" data-ar="تواصل">Contact</span></a></li>
+        </ul>
+    </aside>
+
+    <main>
+    <section class="projects-section">
+        <div class="container">
+            <h1 class="section-title" data-ar="مشاريعي">My Projects</h1>
+            <p class="page-desc" data-ar="كل المشاريع تعمل الآن، افتحها وجرّبها.">Every project is live. Open it and try it.</p>
+            <div class="filters">
+                <button type="button" class="chip" data-filter="all" aria-pressed="true" data-ar="الكل">All</button>
+                <button type="button" class="chip" data-filter="store" aria-pressed="false" data-ar="متاجر">Stores</button>
+                <button type="button" class="chip" data-filter="system" aria-pressed="false" data-ar="أنظمة">Systems</button>
+                <button type="button" class="chip" data-filter="site" aria-pressed="false" data-ar="مواقع">Websites</button>
+            </div>
+            <div class="grid-container projects">
+                <article class="card project-card" data-kind="store system">
+                    <div class="card-img-holder"><img src="images/cozmtik.webp" alt="Sky Beauty E-commerce" data-ar-alt="متجر سكاي بيوتي لمستحضرات التجميل" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="متجر سكاي بيوتي لمستحضرات التجميل">Sky Beauty E-commerce</h3>
+                        <p data-ar="متجر إلكتروني متكامل لمستحضرات التجميل مع لوحة تحكم، إدارة المخزون، ونظام التوصيل.">A complete cosmetics store with an admin dashboard, full inventory control, and delivery management.</p>
+                        <div class="project-tags"><span>Next.js</span><span>MongoDB</span><span>Full-Stack</span><span>Admin</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://sky-beauty-suite-main.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=store" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card" data-kind="system">
+                    <div class="card-img-holder"><img src="images/pic-sys.webp" alt="Attendance Management System" data-ar-alt="نظام تسجيل الحضور المتكامل" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="نظام تسجيل الحضور المتكامل">Attendance Management System</h3>
+                        <p data-ar="تسجيل حضور بمسح QR، مع خريطة مقاعد ولوحة تحكم شاملة لإدارة البيانات.">Check-in with QR scanning, a live seating map and a full attendance dashboard.</p>
+                        <div class="project-tags"><span>React</span><span>Tailwind CSS</span><span>QR</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://sys-check-in.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=system" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card" data-kind="site">
+                    <div class="card-img-holder"><img src="images/Screenshot%202026-01-09%20205644.webp" alt="TEDx Website" data-ar-alt="موقع تيدكس (TEDx)" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="موقع تيدكس (TEDx)">TEDx Website</h3>
+                        <p data-ar="تصميم وتطوير موقع لحدث تيدكس، يشمل المتحدثين والجدول الزمني.">Design and development of a TEDx event website, including speakers and schedule.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://itsharith.github.io/Tedx-Ui/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=business" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card" data-kind="system site">
+                    <div class="card-img-holder"><img src="images/menu-project.webp" alt="Restaurant Menu &amp; Landing Page" data-ar-alt="منيو رقمي وموقع تعريفي للمطاعم" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="منيو رقمي وموقع تعريفي للمطاعم">Restaurant Menu &amp; Landing Page</h3>
+                        <p data-ar="منيو مطاعم تفاعلي متصل بموقع تعريفي لعرض تفاصيل وخدمات المطعم.">An interactive digital menu connected with a professional restaurant landing page.</p>
+                        <div class="project-tags"><span>HTML/CSS</span><span>JavaScript</span><span>Interactive</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://meneu.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=system" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card" data-kind="site">
+                    <div class="card-img-holder"><img src="images/project2.webp" alt="Educational Courses Platform" data-ar-alt="منصة كورسات تعليمية" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="منصة كورسات تعليمية">Educational Courses Platform</h3>
+                        <p data-ar="منصة حديثة للكورسات عبر الإنترنت بواجهة سلسة وتصميم متجاوب.">A modern platform for online courses featuring an intuitive UI and responsive design.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://itsharith.github.io/courses_website/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=business" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card" data-kind="site">
+                    <div class="card-img-holder"><img src="images/portfolio.webp" alt="Nexus Portfolio Template" data-ar-alt="قالب بورتفوليو Nexus" loading="lazy"></div>
+                    <div class="card-content">
+                        <h3 data-ar="قالب بورتفوليو Nexus">Nexus Portfolio Template</h3>
+                        <p data-ar="قالب بورتفوليو حديث قابل للتخصيص، مصمم للمطورين والمبدعين.">A modern and customizable portfolio template designed for developers and creatives.</p>
+                        <div class="project-tags"><span>Responsive</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="card-actions">
+                            <a class="btn" href="https://nexus-core-project.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة الموقع">Visit Site</a>
+                            <a class="btn-outline" href="request.html?type=landing" data-ar="اطلب مثله">Order similar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2 data-ar="لديك فكرة مشروع؟">Have a project in mind?</h2>
+            <p data-ar="اختر ما تحتاجه وستُكتب الرسالة تلقائياً.">Pick what you need and the message writes itself.</p>
+            <a class="btn" href="request.html" data-ar="أرسل طلبك">Send a request</a>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- القائمة العائمة (أزرار التحكم + الصعود للأعلى) -->
+    <div class="floating-controls">
+        <button id="scrollToTopBtn" type="button" aria-label="Back to top" data-ar-aria-label="العودة للأعلى" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+        
+        <button id="lang-btn" class="lang-btn">AR</button>
+        
+        <button id="theme-btn" class="theme-toggle" aria-label="Toggle Theme">
+            <span class="toggle-icon icon-sun">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </span>
+            <span class="toggle-icon icon-moon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </span>
+        </button>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3 class="logo">HaRith</h3>
+                    <p data-ar="مصمم ومطور ويب أهدف لتقديم أفضل الحلول الرقمية. شكراً لزيارتك موقعي الشخصي.">Web Designer &amp; Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
+                </div>
+                <div class="footer-col links-col">
+                    <h4 data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="projects.html" data-ar="مشاريعي">Projects</a></li>
+                        <li><a href="services.html" data-ar="خدماتي">Services</a></li>
+                        <li><a href="about.html" data-ar="عني">About</a></li>
+                        <li><a href="request.html" data-ar="أرسل طلبك">Send a request</a></li>
+                        <li><a href="contact.html" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col map-col">
+                    <h4 data-ar="الجامعة التكنولوجية">University of Technology</h4>
+                    <div class="mini-map"><iframe title="University of Technology map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p><span data-ar="جميع الحقوق محفوظة">All rights reserved</span> &copy; <span id="year">2026</span> HaRith</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=5.1.1"></script>
+</body>
+</html>

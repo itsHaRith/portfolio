@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HaRith | Send a request</title>
+    <meta name="description" content="Build your project request and send it to Harith on Telegram or by email.">
+    <link rel="canonical" href="https://harith.blog/request.html">
+    <meta property="og:title" content="HaRith | Send a request">
+    <meta property="og:description" content="Build your project request and send it to Harith on Telegram or by email.">
+    <meta property="og:image" content="https://harith.blog/images/hero.webp">
+    <meta property="og:url" content="https://harith.blog/request.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- اللغة والثيم المحفوظين قبل الرسم حتى لا ترمش الصفحة -->
+    <script>
+        (function () {
+            var d = document.documentElement, l, t;
+            try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+            if (!l) l = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+            d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            d.dataset.theme = t || 'dark';
+            d.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5.1.1">
+</head>
+<body>
+    <!-- الترجمة: النص الإنجليزي داخل العنصر، والعربي بخاصية data-ar بنفس العنصر -->
+    <nav class="navbar" aria-label="Main">
+        <div class="container">
+            <a href="index.html" class="logo glitch" data-text="HaRith">HaRith</a>
+            <!-- الأيقونة التي لا تسعها الشاشة تنتقل وحدها إلى القائمة الجانبية -->
+            <ul class="nav-icons" id="nav-icons">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="tip" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="tip" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="tip" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="tip" data-ar="عني">About</span></a></li>
+                <li><a href="request.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="tip" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="tip" data-ar="تواصل">Contact</span></a></li>
+            </ul>
+            <button class="round-btn more-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="More pages" data-ar-aria-label="المزيد" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+    </nav>
+    <div class="sidebar-shade" id="sidebar-shade" hidden></div>
+    <aside class="sidebar" id="sidebar" inert>
+        <button class="round-btn" id="sidebar-close" type="button" aria-label="Close" data-ar-aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <ul id="sidebar-links">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="side-label" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="side-label" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="side-label" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="side-label" data-ar="عني">About</span></a></li>
+                <li><a href="request.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="side-label" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="side-label" data-ar="تواصل">Contact</span></a></li>
+        </ul>
+    </aside>
+
+    <main>
+    <section class="request-section">
+        <div class="container">
+            <h1 class="section-title" data-ar="جهّز طلبك">Build Your Request</h1>
+            <p class="page-desc" data-ar="اختر ما تحتاجه وستُكتب الرسالة تلقائياً، ثم ترسلها بنفسك.">Pick what you need and the message writes itself, then you send it.</p>
+            <form class="builder" id="builder">
+            <div class="builder-form">
+                <fieldset>
+                    <legend data-ar="ماذا تحتاج؟">What do you need?</legend>
+                    <div class="options">
+                        <label><input type="radio" name="type" value="landing" checked><span data-ar="صفحة هبوط أو بورتفوليو">Landing page or portfolio</span></label>
+                        <label><input type="radio" name="type" value="business"><span data-ar="موقع شركة">Business website</span></label>
+                        <label><input type="radio" name="type" value="store"><span data-ar="متجر إلكتروني">Online store</span></label>
+                        <label><input type="radio" name="type" value="system"><span data-ar="نظام مخصص">Custom system</span></label>
+                        <label><input type="radio" name="type" value="ui"><span data-ar="تصميم واجهات فقط">UI design only</span></label>
+                        <label><input type="radio" name="type" value="fix"><span data-ar="تعديل موقع موجود">Changes to an existing site</span></label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend data-ar="هل تريد إضافة شيء؟">Anything to add?</legend>
+                    <div class="options">
+                        <label><input type="checkbox" name="extra"><span data-ar="عربي وإنجليزي">Arabic and English</span></label>
+                        <label><input type="checkbox" name="extra"><span data-ar="لوحة تحكم">Admin dashboard</span></label>
+                        <label><input type="checkbox" name="extra"><span data-ar="ربط دومين">Domain setup</span></label>
+                        <label><input type="checkbox" name="extra"><span data-ar="تسجيل حضور QR">QR check-in</span></label>
+                    </div>
+                </fieldset>
+                <label class="field"><span data-ar="اسمك">Your name</span><input type="text" name="name" autocomplete="name"></label>
+                <label class="field"><span data-ar="تفاصيل الفكرة">About the idea</span><textarea name="note" rows="3"></textarea></label>
+            </div>
+            <div class="builder-out">
+                <h3 data-ar="رسالتك">Your message</h3>
+                <p class="preview" id="preview"></p>
+                <a class="btn" id="send-telegram" href="https://t.me/itharith" target="_blank" rel="noopener" data-ar="أرسلها على تيليجرام">Send on Telegram</a>
+                <a class="btn-outline" id="send-email" href="mailto:harith12342461@gmail.com" data-ar="أرسلها بالإيميل">Send by email</a>
+                <button class="btn-outline" id="copy-msg" type="button" data-ar="انسخ الرسالة">Copy the message</button>
+                <p class="status" id="copy-status" role="status"></p>
+            </div>
+        </form>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- القائمة العائمة (أزرار التحكم + الصعود للأعلى) -->
+    <div class="floating-controls">
+        <button id="scrollToTopBtn" type="button" aria-label="Back to top" data-ar-aria-label="العودة للأعلى" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+        
+        <button id="lang-btn" class="lang-btn">AR</button>
+        
+        <button id="theme-btn" class="theme-toggle" aria-label="Toggle Theme">
+            <span class="toggle-icon icon-sun">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </span>
+            <span class="toggle-icon icon-moon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </span>
+        </button>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3 class="logo">HaRith</h3>
+                    <p data-ar="مصمم ومطور ويب أهدف لتقديم أفضل الحلول الرقمية. شكراً لزيارتك موقعي الشخصي.">Web Designer &amp; Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
+                </div>
+                <div class="footer-col links-col">
+                    <h4 data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="projects.html" data-ar="مشاريعي">Projects</a></li>
+                        <li><a href="services.html" data-ar="خدماتي">Services</a></li>
+                        <li><a href="about.html" data-ar="عني">About</a></li>
+                        <li><a href="request.html" data-ar="أرسل طلبك">Send a request</a></li>
+                        <li><a href="contact.html" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col map-col">
+                    <h4 data-ar="الجامعة التكنولوجية">University of Technology</h4>
+                    <div class="mini-map"><iframe title="University of Technology map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p><span data-ar="جميع الحقوق محفوظة">All rights reserved</span> &copy; <span id="year">2026</span> HaRith</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=5.1.1"></script>
+</body>
+</html>

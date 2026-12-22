@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HaRith | About</title>
+    <meta name="description" content="About Harith: computer science student at the University of Technology in Baghdad and freelance web developer.">
+    <link rel="canonical" href="https://harith.blog/about.html">
+    <meta property="og:title" content="HaRith | About">
+    <meta property="og:description" content="About Harith: computer science student at the University of Technology in Baghdad and freelance web developer.">
+    <meta property="og:image" content="https://harith.blog/images/hero.webp">
+    <meta property="og:url" content="https://harith.blog/about.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- اللغة والثيم المحفوظين قبل الرسم حتى لا ترمش الصفحة -->
+    <script>
+        (function () {
+            var d = document.documentElement, l, t;
+            try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+            if (!l) l = /^ar/i.test(navigator.language) ? 'ar' : 'en';
+            d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            d.dataset.theme = t || 'dark';
+            d.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=5.1.1">
+</head>
+<body>
+    <!-- الترجمة: النص الإنجليزي داخل العنصر، والعربي بخاصية data-ar بنفس العنصر -->
+    <nav class="navbar" aria-label="Main">
+        <div class="container">
+            <a href="index.html" class="logo glitch" data-text="HaRith">HaRith</a>
+            <!-- الأيقونة التي لا تسعها الشاشة تنتقل وحدها إلى القائمة الجانبية -->
+            <ul class="nav-icons" id="nav-icons">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="tip" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="tip" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="tip" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="tip" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="tip" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="tip" data-ar="تواصل">Contact</span></a></li>
+            </ul>
+            <button class="round-btn more-btn" id="more-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="More pages" data-ar-aria-label="المزيد" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+    </nav>
+    <div class="sidebar-shade" id="sidebar-shade" hidden></div>
+    <aside class="sidebar" id="sidebar" inert>
+        <button class="round-btn" id="sidebar-close" type="button" aria-label="Close" data-ar-aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <ul id="sidebar-links">
+                <li><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span class="side-label" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="projects.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="side-label" data-ar="مشاريعي">Projects</span></a></li>
+                <li><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9-9 9-9-9z"/><path d="M7.5 7.5h.01"/></svg><span class="side-label" data-ar="خدماتي">Services</span></a></li>
+                <li><a href="about.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg><span class="side-label" data-ar="عني">About</span></a></li>
+                <li><a href="request.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg><span class="side-label" data-ar="أرسل طلبك">Send a request</span></a></li>
+                <li><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg><span class="side-label" data-ar="تواصل">Contact</span></a></li>
+        </ul>
+    </aside>
+
+    <main>
+    <section class="about-section">
+        <div class="container">
+            <h1 class="section-title" data-ar="عني">About Me</h1>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p class="about-text" data-ar="أدرس علوم الحاسوب في الجامعة التكنولوجية ببغداد، وأعمل مطور ويب مستقلاً في الوقت نفسه. أهتم بالتصميم بقدر اهتمامي بالكود، لذلك أتولى المشروع من أول رسمة إلى يوم الإطلاق.">I study Computer Science at the University of Technology in Baghdad and work as a freelance web developer alongside it. I care about design as much as code, so I take a project from the first sketch to launch day.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="contact.html" data-ar="تواصل معي">Contact Me</a>
+                        <a class="btn-outline" href="projects.html" data-ar="شاهد أعمالي">View Projects</a>
+                    </div>
+                </div>
+                <ul class="facts">
+                    <li class="fact"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span><div><span class="fact-date" data-ar="2024 إلى الآن">2024 to now</span><h3 data-ar="مطور ومصمم مستقل">Freelance developer &amp; designer</h3><p data-ar="مواقع وبورتفوليوهات ولوحات تحكم لعملاء على Fiverr ومستقل، مع إصلاح وتحسين أنظمة موجودة.">Websites, portfolios and dashboards for clients on Fiverr and Mostaql, plus fixing and improving existing systems.</p></div></li>
+                    <li class="fact"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L1 9l11 5 11-5z"/><path d="M5 11.5V17c2 2 4.500 3 7 3s5-1 7-3v-5.500M23 9v6"/></svg></span><div><span class="fact-date" data-ar="التخرج 2027">Graduating 2027</span><h3 data-ar="بكالوريوس علوم حاسوب">BSc in Computer Science</h3><p data-ar="الجامعة التكنولوجية، بغداد. طالب في المرحلة الرابعة.">University of Technology, Baghdad. Fourth-year student.</p></div></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="photos-section">
+        <div class="container">
+            <h2 class="section-title" data-ar="صوري">Photos</h2>
+            <!-- الصورة النشطة تتوسع والبقية تضيق -->
+            <div class="panels" id="panels" role="group" aria-label="Photos" data-ar-aria-label="الصور">
+                <button type="button" class="panel active" aria-pressed="true" aria-label="Photo 1" data-ar-aria-label="صورة 1"><img src="images/photo_23.webp" width="640" height="640" style="object-position: 50% 30%" alt=""></button>
+                <button type="button" class="panel" aria-pressed="false" aria-label="Photo 2" data-ar-aria-label="صورة 2"><img src="images/about.webp" width="900" height="1200" style="object-position: 55% 38%" alt=""></button>
+                <button type="button" class="panel" aria-pressed="false" aria-label="Photo 3" data-ar-aria-label="صورة 3"><img src="images/hero.webp" width="1600" height="900" style="object-position: 47% 60%" alt=""></button>
+                <button type="button" class="panel" aria-pressed="false" aria-label="Photo 4" data-ar-aria-label="صورة 4"><img src="images/photo2.webp" width="720" height="1280" style="object-position: 40% 25%" alt=""></button>
+            </div>
+            <div class="panels-bar">
+                <button type="button" class="round-btn" id="panel-prev" aria-label="Previous photo" data-ar-aria-label="الصورة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <span class="panels-progress" aria-hidden="true"><i id="panel-progress"></i></span>
+                <button type="button" class="round-btn" id="panel-next" aria-label="Next photo" data-ar-aria-label="الصورة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- القائمة العائمة (أزرار التحكم + الصعود للأعلى) -->
+    <div class="floating-controls">
+        <button id="scrollToTopBtn" type="button" aria-label="Back to top" data-ar-aria-label="العودة للأعلى" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+        
+        <button id="lang-btn" class="lang-btn">AR</button>
+        
+        <button id="theme-btn" class="theme-toggle" aria-label="Toggle Theme">
+            <span class="toggle-icon icon-sun">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </span>
+            <span class="toggle-icon icon-moon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </span>
+        </button>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3 class="logo">HaRith</h3>
+                    <p data-ar="مصمم ومطور ويب أهدف لتقديم أفضل الحلول الرقمية. شكراً لزيارتك موقعي الشخصي.">Web Designer &amp; Developer aiming to provide the best digital solutions. Thanks for visiting my portfolio.</p>
+                </div>
+                <div class="footer-col links-col">
+                    <h4 data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="projects.html" data-ar="مشاريعي">Projects</a></li>
+                        <li><a href="services.html" data-ar="خدماتي">Services</a></li>
+                        <li><a href="about.html" data-ar="عني">About</a></li>
+                        <li><a href="request.html" data-ar="أرسل طلبك">Send a request</a></li>
+                        <li><a href="contact.html" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col map-col">
+                    <h4 data-ar="الجامعة التكنولوجية">University of Technology</h4>
+                    <div class="mini-map"><iframe title="University of Technology map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.164669678688!2d44.44546231519556!3d33.31477298081292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15577f66a2d66649%3A0x246f91aec755134!2sUniversity%20of%20Technology!5e0!3m2!1sen!2siq!4v1625581234567!5m2!1sen!2siq" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p><span data-ar="جميع الحقوق محفوظة">All rights reserved</span> &copy; <span id="year">2026</span> HaRith</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=5.1.1"></script>
+</body>
+</html>
